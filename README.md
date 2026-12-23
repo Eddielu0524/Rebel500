@@ -45,7 +45,7 @@ npm run dev
 
 **目前是參考照片重建的 3D 外觀預覽，並非所有細節 1:1 真實還原。**
 
-參考來源：[Honda 台灣 Rebel500 官方頁面](https://moto.honda-taiwan.com.tw/motor/Detail/681dd145-be45-4248-a34e-8c554ccc8e8b)、[Honda 日本 2025 官方發表照片](https://global.honda/jp/news/2025/2250206-rebel500/image_download.html)、[Honda 日本車款細節](https://www.honda.co.jp/Rebel500/features01.html)。查閱日期：2026-09-30。完整照片來源與造型觀察記於 `public/references/sources.md`。台灣標準車為基礎，日本照片只補充角度與表面細節，各地配備可能不同。
+參考來源：[Honda 台灣 Rebel500 官方頁面](https://moto.honda-taiwan.com.tw/motor/Detail/681dd145-be45-4248-a34e-8c554ccc8e8b)、[Honda 日本 2025 官方發表照片](https://global.honda/jp/news/2025/2250206-rebel500/image_download.html)、[Honda 日本車款細節](https://www.honda.co.jp/Rebel500/features01.html)。查閱日期：2026-09-30。完整照片來源與造型觀察記於 `references/sources.md`。台灣標準車為基礎，日本照片只補充角度與表面細節，各地配備可能不同。
 
 - 以公尺建模；軸距 1.490 m。
 - 前輪 130/90-16 → 輪胎名義外半徑 0.3202 m；後輪 150/80-16 → 0.3232 m。
