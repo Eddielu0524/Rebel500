@@ -67,7 +67,7 @@ npm run build
 npm run preview
 ```
 
-單元測試涵蓋配件互斥、可逆安裝、JSON 舊版遷移、網址與圖片驗證、尺寸邊界、模型快取與釋放、非同步圖片載入、儲存失敗與輪胎尺寸。瀏覽器互動檢查及截圖位於 `output/playwright`。
+單元測試涵蓋配件互斥、可逆安裝、JSON 舊版遷移、網址與圖片驗證、尺寸邊界、模型快取與釋放、非同步圖片載入、儲存失敗與輪胎尺寸。瀏覽器驗證步驟在 `.cursor/skills/verify-rebel-studio/`，證據寫入 `output/verify-rebel-studio`。
 
 `src/materials.js`：微表面與塗層；`src/custom-parts.js`：配件模板及資料驗證；`src/custom-parts-3d.js`：配件場景與貼圖生命週期；`src/custom-parts-ui.js`：匯入、試擺與配件庫。
 
