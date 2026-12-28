@@ -2,4 +2,9 @@ node_modules/
 dist/
 output/
 .playwright-cli/
+.venv/
+.venv*/
+__pycache__/
+*.pyc
+*.backup
 *.log
