@@ -25,6 +25,8 @@ jobs:
           cache: npm
       - name: Install dependencies
         run: npm ci
+      - name: Audit dependencies
+        run: npm run audit
       - name: Test configuration logic
         run: npm test
       - name: Build site
